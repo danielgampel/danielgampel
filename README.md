@@ -17,6 +17,12 @@ Growth and operations software for independent pharmacies. The owner of an indep
 
 <a href="https://github.com/danielgampel/genscripts-overview"><img src="https://raw.githubusercontent.com/danielgampel/genscripts-overview/main/screenshots/call-list.png" alt="GenScripts call list" width="700"></a>
 
+## Other projects
+
+### [Azure contact form app: Commvault Cloud Rewind demo](https://github.com/danielgampel/contactform-backend)
+
+As a sales engineering intern at Commvault in 2025, I built a three-tier web app on Azure (Static Web Apps, a Node.js API on App Service, Azure SQL) for a client demo. A coworker took it down with malware, and we used Commvault Cloud Rewind to restore the whole environment in about five minutes.
+
 ## Skills
 
 Python · SQL · Flask · Azure · AWS · ServiceNow · Claude Code · MCP · Git
